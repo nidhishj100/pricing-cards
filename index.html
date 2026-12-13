@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Paperlane | Choose Your Plan</title>
+  <meta name="description" content="Explore Paperlane's flexible workspace pricing plans. Choose Starter, Pro or Team with monthly and yearly billing.">
+
+  <meta name="theme-color" content="#e9eefb">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <main class="pricing" aria-labelledby="title">
+
+    <header class="intro">
+      <p class="brand">PAPERLANE <span>✳</span></p>
+
+      <p class="eyebrow">SIMPLE PRICING. BIG IDEAS.</p>
+
+      <h1 id="title">
+        The right plan for<br>
+        <span>your next big thing.</span>
+      </h1>
+
+      <p class="sub">
+        Everything you need to organize ideas, collaborate
+        with your team and get meaningful work done.
+      </p>
+
+      <div class="billing-area">
+        <div class="toggle" id="toggle"
+             data-period="monthly"
+             role="group"
+             aria-label="Choose billing period">
+
+          <span class="thumb" aria-hidden="true"></span>
+
+          <button type="button" id="monthly"
+                  class="active" aria-pressed="true">
+            Monthly
+          </button>
+
+          <button type="button" id="yearly"
+                  aria-pressed="false">
+            Yearly <span class="chip">Save 20%</span>
+          </button>
+        </div>
+
+        <p class="billing-hint">
+          Flexible plans. No hidden charges.
+        </p>
+      </div>
+    </header>
+
+    <section class="cards" aria-label="Available pricing plans">
+
+      <!-- STARTER PLAN -->
+      <article class="card" data-plan="Starter">
+
+        <div class="plan-top">
+          <span class="plan-icon starter-icon">✳</span>
+          <span class="plan-label">01 / ESSENTIAL</span>
+        </div>
+
+        <h2>Starter</h2>
+
+        <p class="tag">
+          A simple beginning for your ideas.
+        </p>
+
+        <div class="price-area">
+          <p class="amount">
+            <span class="cur">₹</span>
+            <span class="price"
+                  data-monthly="299"
+                  data-yearly="2870">299</span>
+          </p>
+
+          <p class="unit-line">
+            <span class="unit">per month</span>
+          </p>
+        </div>
+
+        <p class="note" data-note>
+          Billed monthly. Cancel any time.
+        </p>
+
+        <div class="feature-heading">WHAT'S INCLUDED</div>
+
+        <ul class="features">
+          <li>1 workspace</li>
+          <li>Up to 3 collaborators</li>
+          <li>5 GB file storage</li>
+          <li>Basic templates</li>
+          <li>Community support</li>
+        </ul>
+
+        <button type="button" class="cta" data-cta>
+          Start with Starter <span>↗</span>
+        </button>
+      </article>
+
+      <!-- POPULAR PLAN -->
+      <article class="card popular" data-plan="Pro">
+
+        <span class="ribbon">MOST POPULAR</span>
+
+        <div class="plan-top">
+          <span class="plan-icon pro-icon">✦</span>
+          <span class="plan-label">02 / PROFESSIONAL</span>
+        </div>
+
+        <h2>Pro</h2>
+
+        <p class="tag">
+          More power for growing ambitions.
+        </p>
+
+        <div class="price-area">
+          <p class="amount">
+            <span class="cur">₹</span>
+            <span class="price"
+                  data-monthly="499"
+                  data-yearly="4790">499</span>
+          </p>
+
+          <p class="unit-line">
+            <span class="unit">per month</span>
+          </p>
+        </div>
+
+        <p class="note" data-note>
+          Billed monthly. Cancel any time.
+        </p>
+
+        <div class="feature-heading">WHAT'S INCLUDED</div>
+
+        <ul class="features">
+          <li>Unlimited workspaces</li>
+          <li>Up to 15 collaborators</li>
+          <li>100 GB file storage</li>
+          <li>Version history (90 days)</li>
+          <li>Priority email support</li>
+        </ul>
+
+        <button type="button" class="cta" data-cta>
+          Go Pro <span>↗</span>
+        </button>
+      </article>
+
+      <!-- TEAM PLAN -->
+      <article class="card best" data-plan="Team">
+
+        <span class="ribbon">BEST VALUE</span>
+
+        <div class="plan-top">
+          <span class="plan-icon team-icon">◆</span>
+          <span class="plan-label">03 / COLLABORATION</span>
+        </div>
+
+        <h2>Team</h2>
+
+        <p class="tag">
+          Built for teams that think bigger.
+        </p>
+
+        <div class="price-area">
+          <p class="amount">
+            <span class="cur">₹</span>
+            <span class="price"
+                  data-monthly="999"
+                  data-yearly="9590">999</span>
+          </p>
+
+          <p class="unit-line">
+            <span class="unit">per month</span>
+          </p>
+        </div>
+
+        <p class="note" data-note>
+          Billed monthly. Cancel any time.
+        </p>
+
+        <div class="feature-heading">WHAT'S INCLUDED</div>
+
+        <ul class="features">
+          <li>Unlimited collaborators</li>
+          <li>1 TB shared storage</li>
+          <li>Admin roles and permissions</li>
+          <li>Unlimited version history</li>
+          <li>Live chat support</li>
+        </ul>
+
+        <button type="button" class="cta" data-cta>
+          Choose Team <span>↗</span>
+        </button>
+      </article>
+
+    </section>
+
+    <footer class="footer">
+      <p>✳ PAPERLANE</p>
+      <p>Good work deserves a great workspace.</p>
+      <p class="fine">
+        All prices are fictional and created for educational
+        purposes. Prices are displayed in Indian Rupees.
+        Yearly billing is charged once a year.
+      </p>
+    </footer>
+
+    <p class="toast" id="toast"
+       role="status" aria-live="polite"></p>
+
+  </main>
+</body>
+</html>
